@@ -1,6 +1,6 @@
 "use client"
 
-import { Product } from "@prisma/client"
+import { Product } from '@/generated/prisma'
 import { useStore } from "@/src/store"
 
 type AddProductButtonProps = {

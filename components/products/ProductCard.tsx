@@ -1,5 +1,5 @@
 import { formatCurrency, getImagePath } from "@/src/utils"
-import { Product } from "@prisma/client"
+import { Product } from '@/generated/prisma'
 import Image from "next/image"
 import AddProductButton from "./AddProductButton"
 
